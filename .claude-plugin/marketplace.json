@@ -1,0 +1,16 @@
+{
+  "name": "binary-test-marketplace",
+  "owner": {
+    "name": "Test User"
+  },
+  "metadata": {
+    "description": "Test marketplace to verify binary distribution works"
+  },
+  "plugins": [
+    {
+      "name": "binary-test",
+      "source": "./plugins/binary-test",
+      "description": "Test plugin with a Go binary that runs on SessionStart"
+    }
+  ]
+}

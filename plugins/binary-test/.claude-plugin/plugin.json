@@ -1,9 +1,10 @@
 {
-  "$schema": "https://json.schemastore.org/claude-plugin.json",
-  "name": "test-binary-plugin",
+  "name": "binary-test",
   "version": "0.0.1",
   "description": "Test if plugins can ship binaries",
-  "author": "test",
+  "author": {
+    "name": "test"
+  },
   "license": "MIT",
-  "hooks": true
+  "hooks": "./hooks/hooks.json"
 }
